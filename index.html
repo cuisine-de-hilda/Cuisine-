@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#4C6244">
+<title>La cuisine de Hilda</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#F7F2E7;color:#33291F;font:21px/1.45 system-ui,sans-serif}
+.page{max-width:800px;margin:0 auto;padding:20px 20px 40px}
+h1,h2,h3{font-family:Georgia,serif;line-height:1.15;margin:.4em 0}
+h1{font-size:46px;text-align:center}
+.sous{text-align:center;color:#80512E;font:italic 25px Georgia,serif;margin:0 0 16px}
+button,.btn,input,select,textarea{font:inherit;border-radius:18px;border:2px solid #C9A57F;background:#FFFDF7;color:inherit;padding:14px 18px}
+button,.btn{font-weight:700;cursor:pointer;min-height:64px;text-decoration:none;display:flex;align-items:center;justify-content:center;gap:8px;text-align:center}
+.plein{background:#4C6244;border-color:#4C6244;color:#FFFDF7}
+.danger{border-color:#8E3B2A;color:#8E3B2A}
+.grand{min-height:100px;font-size:30px;width:100%}
+.grille{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:14px}
+.hero{display:block;width:100%;height:auto;border-radius:22px;margin-bottom:16px}
+label{display:block;font-weight:700;margin:14px 0 4px}
+input,textarea,select{width:100%}
+textarea{min-height:160px}
+.carte{display:block;width:100%;text-align:left;margin:10px 0;justify-content:flex-start}
+.carte img{width:84px;height:84px;object-fit:cover;border-radius:12px}
+.photo{width:100%;border-radius:18px}
+.note{background:#E8EFE2;border-radius:16px;padding:14px 18px;margin:12px 0}
+.defi{background:#33291F;color:#FFF6E2;border-radius:20px;padding:12px 22px;margin-top:14px}
+.texte{white-space:pre-line}
+[hidden]{display:none}
+</style>
+</head>
+<body>
+<main class="page" id="app"></main>
+<script src="app.js"></script>
+</body>
+</html>
